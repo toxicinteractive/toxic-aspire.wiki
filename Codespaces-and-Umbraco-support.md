@@ -1,5 +1,3 @@
-_NOTE: These features are automatically included when calling `IDistributedApplicationBuilder.WithToxicDefaults()`._
-
 ## GitHub Codespaces support
 Detects whether Aspire is running in a GitHub Codespace and provides the `ExecutionContext.IsCodespace` property.
 
