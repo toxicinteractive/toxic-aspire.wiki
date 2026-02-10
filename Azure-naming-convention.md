@@ -1,6 +1,8 @@
 ## Automatic resource naming
 By calling `IDistributedApplicationBuilder.WithAzureNamingConvention()` you will get automatically renamed resources in Azure when running `aspire publish` or `aspire deploy`, according to a default naming convention, instead of having to manually configure the names yourself for each resource.
 
+_NOTE: If you call this, you also need to provide the `AZURE__LOCATION` variable (suitably in appsettings.json) to avoid an error while publishing. This is used as the default location segment if no explicit resource location is set._
+
 ## Default naming convention
 Call: `IDistributedApplicationBuilder.WithAzureNamingConvention("project")`.
 
