@@ -19,3 +19,6 @@ Container app example: `ca-project-cms-prod-swc`
 
 ## Custom resolvers
 You can add custom name resolvers for all the above segments if you want to customize your naming convention, including for specific resource types. Refer to the source code.
+
+## More detailed information
+Can be found in a blog post here: https://jrunestone.github.io/custom-azure-naming-convention-aspire/
